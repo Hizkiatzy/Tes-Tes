@@ -204,5 +204,5 @@ def hitung_kedaluwarsa(tgl_produksi, aturan_durasi):
         return tgl_produksi + timedelta(weeks=nilai)
     elif satuan == "bulan":
         return tambah_bulan(tgl_produksi, nilai)
-    return None,
+    return None
 
