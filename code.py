@@ -192,6 +192,7 @@ KATALOG_BAHAN = {
 }
 
 
+
 def hitung_kedaluwarsa(tgl_produksi, aturan_durasi):
     """Menghitung tanggal kedaluwarsa berdasarkan aturan durasi."""
     if aturan_durasi is None:
