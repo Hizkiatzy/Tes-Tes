@@ -190,3 +190,19 @@ KATALOG_BAHAN = {
         },
     },
 }
+
+
+def hitung_kedaluwarsa(tgl_produksi, aturan_durasi):
+    """Menghitung tanggal kedaluwarsa berdasarkan aturan durasi."""
+    if aturan_durasi is None:
+        return None
+
+    satuan, nilai = aturan_durasi
+    if satuan == "hari":
+        return tgl_produksi + timedelta(days=nilai)
+    elif satuan == "minggu":
+        return tgl_produksi + timedelta(weeks=nilai)
+    elif satuan == "bulan":
+        return tambah_bulan(tgl_produksi, nilai)
+    return None
+
